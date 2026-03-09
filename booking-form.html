@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initia l-scale=1.0">
+    <title>Booking Form - Rental.al</title>
+    <link rel="stylesheet" href="booking-form-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="home.html"><img src="maar-rental-logo.jpeg" alt="Rental.al Logo"></a>
+            </div>
+            <nav class="nav">
+                <a href="about.html">ABOUT</a>
+                <a href="index.html">OUR FLEET</a>
+                <a href="contact.html">CONTACT US</a>
+            </nav>
+            <div class="social-links">
+                <a href="https://api.whatsapp.com/send?phone=355696940914" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/rental.al/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/Rentalal-100744752169101" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                <a href="tel:+355696940914"><i class="fas fa-phone"></i></a>
+                <a href="mailto:mariodajko@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Booking Form Section -->
+    <section class="booking-section">
+        <div class="container">
+            <h1 class="booking-title">Booking Form</h1>
+            
+            <div class="form-container">
+                <div class="agency-info">
+                    <p><strong>Agency:</strong> Mario Dajko</p>
+                    <p><strong>VAT NO:</strong> K9451041J</p>
+                    <p><strong>Address:</strong> Stacioni i Trenit, Durres</p>
+                    <p><strong>Cel:</strong> +355 69 694 0914</p>
+                </div>
+
+                <form id="bookingForm">
+                    <p class="form-intro">Please fill out the form below to complete your booking.</p>
+                    
+                    <h3 class="form-section-title">Personal Information</h3>
+                    
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="birthDate">Birth Date *</label>
+                            <input type="date" id="birthDate" name="birthDate" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="birthPlace">Birth Place *</label>
+                            <input type="text" id="birthPlace" name="birthPlace" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address *</label>
+                        <input type="text" id="address" name="address" required>
+                    </div>
+
+                    <h3 class="form-section-title">Document Information</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="driverLicenseNo">Driver License No *</label>
+                            <input type="text" id="driverLicenseNo" name="driverLicenseNo" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="licenseIssuedDate">Driver License Issued On Date *</label>
+                            <input type="date" id="licenseIssuedDate" name="licenseIssuedDate" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="passportNo">Passport No *</label>
+                            <input type="text" id="passportNo" name="passportNo" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="passportIssuedDate">Passport Issued On Date *</label>
+                            <input type="date" id="passportIssuedDate" name="passportIssuedDate" required>
+                        </div>
+                    </div>
+
+                    <h3 class="form-section-title">Rental Details</h3>
+
+                    <div class="form-group">
+                        <label for="autoType">Auto Type *</label>
+                        <input type="text" id="autoType" name="autoType" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dateOut">Date Out *</label>
+                            <input type="date" id="dateOut" name="dateOut" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="timeOut">Time Out *</label>
+                            <input type="time" id="timeOut" name="timeOut" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="dateIn">Date In *</label>
+                            <input type="date" id="dateIn" name="dateIn" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="timeIn">Time In *</label>
+                            <input type="time" id="timeIn" name="timeIn" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="rentedAt">Rented at *</label>
+                            <input type="text" id="rentedAt" name="rentedAt" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="willReturnTo">Will return to *</label>
+                            <input type="text" id="willReturnTo" name="willReturnTo" required>
+                        </div>
+                    </div>
+
+                    <h3 class="form-section-title">Vehicle Information</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="kmOut">Km out *</label>
+                            <input type="number" id="kmOut" name="kmOut" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="kmIn">Km in</label>
+                            <input type="number" id="kmIn" name="kmIn">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fuel">Fuel *</label>
+                            <select id="fuel" name="fuel" required>
+                                <option value="">Select fuel level</option>
+                                <option value="E">E (Empty)</option>
+                                <option value="1/4">1/4</option>
+                                <option value="1/2">1/2</option>
+                                <option value="3/4">3/4</option>
+                                <option value="F">F (Full)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="drivingPlate">Driving Plate *</label>
+                            <input type="text" id="drivingPlate" name="drivingPlate" required>
+                        </div>
+                    </div>
+
+                    <h3 class="form-section-title">Payment Information</h3>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="days">Days *</label>
+                            <input type="number" id="days" name="days" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tax">Tax *</label>
+                            <input type="number" id="tax" name="tax" step="0.01" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="total">Total *</label>
+                        <input type="number" id="total" name="total" step="0.01" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="extraDays">Extra Days</label>
+                            <input type="number" id="extraDays" name="extraDays">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="extraKms">Extra Kms</label>
+                            <input type="number" id="extraKms" name="extraKms">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="finalTotal">Total</label>
+                        <input type="number" id="finalTotal" name="finalTotal" step="0.01">
+                    </div>
+
+                    <h3 class="form-section-title">Agreement</h3>
+
+                    <div class="agreement-section">
+                        <label class="checkbox-container">
+                            <input type="checkbox" id="agreementCheckbox" required>
+                            <span class="checkmark"></span>
+                            <span class="checkbox-text">I read the conditions mentioned on both pages of this contract and I absolutely agree. All the information I give the company regarding this contract is absolutely true.</span>
+                        </label>
+                    </div>
+
+                    <div class="payment-method-section">
+                        <div class="payment-row">
+                            <div class="form-group">
+                                <label for="totalAmount">Total Amount *</label>
+                                <input type="number" id="totalAmount" name="totalAmount" step="0.01" required>
+                            </div>
+                            <div class="payment-options" role="radiogroup" aria-label="Payment Method">
+                                <label class="payment-checkbox">
+                                    <input type="radio" name="paymentMethod" value="cash" required>
+                                    <span class="payment-checkmark"></span>
+                                    <span class="payment-text">Cash</span>
+                                </label>
+                                <label class="payment-checkbox">
+                                    <input type="radio" name="paymentMethod" value="credit">
+                                    <span class="payment-checkmark"></span>
+                                    <span class="payment-text">Credit</span>
+                                </label>
+                                <label class="payment-checkbox">
+                                    <input type="radio" name="paymentMethod" value="notPaid">
+                                    <span class="payment-checkmark"></span>
+                                    <span class="payment-text">Not Paid</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="btn-container">
+                        <button type="submit" class="btn-submit">SUBMIT BOOKING</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MAAR RENTAL</h3>
+                    <p>Your trusted car rental partner in Albania. Providing quality vehicles and exceptional service.</p>
+                    <div class="footer-social">
+                        <a href="https://api.whatsapp.com/send?phone=355696940914" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.instagram.com/rental.al/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/Rentalal-100744752169101" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="index.html">Our Fleet</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +355 69 694 0914</li>
+                        <li><i class="fas fa-envelope"></i> info@rental.al</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Tirana, Albania</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Maar Rental. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="booking-form-script.js"></script>
+</body>
+</html>

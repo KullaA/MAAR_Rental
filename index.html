@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Fleet - Car Rental</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="home.html"><img src="maar-rental-logo.jpeg" alt="Rental.al Logo"></a>
+            </div>
+            <nav class="nav">
+                <a href="about.html">ABOUT</a>
+                <a href="index.html" class="active">OUR FLEET</a>
+                <a href="contact.html">CONTACT US</a>
+            </nav>
+            <div class="social-links">
+                <a href="https://api.whatsapp.com/send?phone=355696940914" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                <a href="https://www.instagram.com/rental.al/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/Rentalal-100744752169101" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
+                <a href="tel:+355696940914"><i class="fas fa-phone"></i></a>
+                <a href="mailto:mariodajko@gmail.com"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <h1 class="page-title">Our Fleet</h1>
+            
+            <div class="fleet-container">
+                <!-- Filter Sidebar -->
+                <aside class="filter-sidebar">
+                    <h3>Filter Fleet</h3>
+                    
+                    <div class="filter-group">
+                        <label>
+                            <i class="fas fa-search"></i> Search
+                        </label>
+                        <input type="text" id="searchInput" placeholder="Search cars...">
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Year</label>
+                        <div class="range-slider">
+                            <input type="range" id="yearMin" min="2005" max="2026" value="2005">
+                            <input type="range" id="yearMax" min="2005" max="2026" value="2026">
+                            <div class="range-values">
+                                <span id="yearMinVal">2005</span>
+                                <span id="yearMaxVal">2026</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Engine</label>
+                        <div class="range-slider">
+                            <input type="range" id="engineMin" min="2" max="6.3" step="0.1" value="2">
+                            <input type="range" id="engineMax" min="2" max="6.3" step="0.1" value="6.3">
+                            <div class="range-values">
+                                <span id="engineMinVal">2</span>
+                                <span id="engineMaxVal">6.3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Seats</label>
+                        <div class="range-slider">
+                            <input type="range" id="seatsMin" min="2" max="8" value="2">
+                            <input type="range" id="seatsMax" min="2" max="8" value="8">
+                            <div class="range-values">
+                                <span id="seatsMinVal">2</span>
+                                <span id="seatsMaxVal">8</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Price</label>
+                        <div class="range-slider">
+                            <input type="range" id="priceMin" min="20" max="450" value="20">
+                            <input type="range" id="priceMax" min="20" max="450" value="450">
+                            <div class="range-values">
+                                <span id="priceMinVal">20€</span>
+                                <span id="priceMaxVal">450€</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Fuel</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" value="Diesel" checked> Diesel</label>
+                            <label><input type="checkbox" value="Gasoline" checked> Gasoline</label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Transmission</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" value="Manual" checked> Manual</label>
+                            <label><input type="checkbox" value="Automatic" checked> Automatic</label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Category</label>
+                        <div class="checkbox-group">
+                            <label><input type="checkbox" value="Standard" checked> Standard</label>
+                            <label><input type="checkbox" value="Luxury" checked> Luxury</label>
+                        </div>
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Pickup Date & Time</label>
+                        <input type="datetime-local" id="pickupDate">
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Return Date & Time</label>
+                        <input type="datetime-local" id="returnDate">
+                    </div>
+
+                    <div class="filter-group">
+                        <label>Sort by</label>
+                        <select id="sortBy">
+                            <option value="price">Price</option>
+                            <option value="year">Year</option>
+                            <option value="popularity">Popularity</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-buttons">
+                        <button class="btn-clear" id="clearFilters">Clear</button>
+                        <button class="btn-apply" id="applyFilters">Apply</button>
+                    </div>
+                </aside>
+
+                <!-- Car Grid -->
+                <div class="car-grid" id="carGrid">
+                    <!-- Cars will be dynamically loaded here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Maar Rental. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
